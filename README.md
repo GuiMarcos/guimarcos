@@ -40,8 +40,8 @@
 
 <h3 align="center">Projetos em Destaque</h3>
 <!-- START_FEATURED_PROJECTS -->
-<table width="100%" cellspacing="0" cellpadding="12" border="1" bordercolor="#000000">
-<tr>
+<table width="100%" cellspacing="0" cellpadding="12" border="1" bordercolor="#000000" bgcolor="#30363d">
+<tr bgcolor="#30363d">
     <td width="50%" valign="top" bgcolor="#30363d">
       <h4 align="center">📈 <a href="https://github.com/GuiMarcos/fullstack-data-pipeline">Data Pipeline</a></h4>
       <p align="center"><b>Angular • Docker • n8n • PostgreSQL</b></p>
@@ -54,7 +54,7 @@
       <p>Meu espaço na web. Portfólio construído com Angular, unindo engenharia de software e atenção a UI/UX.</p>
     </td>
 </tr>
-<tr>
+<tr bgcolor="#30363d">
     <td width="50%" valign="top" bgcolor="#30363d">
       <h4 align="center">🛰️ <a href="https://github.com/GuiMarcos/SpaceX-Page">Página inspirada na Space X</a></h4>
       <p align="center"><b>HTML • SCSS</b></p>

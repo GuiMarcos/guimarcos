@@ -102,7 +102,7 @@ function buildTable(cards) {
         const left = cards[i];
         const right = cards[i + 1] || '    <td width="50%" valign="top" bgcolor="#30363d"></td>';
 
-        rows.push('<tr>');
+        rows.push('<tr bgcolor="#30363d">');
         rows.push(left);
         rows.push('    <td width="1" bgcolor="#000000"></td>');
         rows.push(right);
@@ -110,7 +110,7 @@ function buildTable(cards) {
     }
 
     return [
-        '<table width="100%" cellspacing="0" cellpadding="12" border="1" bordercolor="#000000">',
+        '<table width="100%" cellspacing="0" cellpadding="12" border="1" bordercolor="#000000" bgcolor="#30363d">',
         ...rows,
         '</table>',
     ].join('\n');
