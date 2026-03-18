@@ -1,0 +1,44 @@
+name: Atualizar README com Projetos
+
+on:
+  schedule:
+    # Roda todo dia às 08:00 UTC (ajuste o horário conforme necessário)
+    - cron: '0 8 * * *'
+  # Permite rodar manualmente pelo Actions no GitHub
+  workflow_dispatch:
+
+jobs:
+  update-projects:
+    runs-on: ubuntu-latest
+    
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '18'
+
+      - name: Atualizar README
+        run: node scripts/update-featured-projects.mjs
+        env:
+          GITHUB_OWNER: guimarcos
+
+      - name: Verificar mudanças
+        id: git-check
+        run: |
+          if git diff --quiet README.md; then
+            echo "changed=false" >> $GITHUB_OUTPUT
+          else
+            echo "changed=true" >> $GITHUB_OUTPUT
+          fi
+
+      - name: Commit e Push (se houver mudanças)
+        if: steps.git-check.outputs.changed == 'true'
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action"
+          git add README.md
+          git commit -m "chore: atualizar projetos em destaque"
+          git push

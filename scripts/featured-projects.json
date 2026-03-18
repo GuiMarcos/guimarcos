@@ -1,0 +1,22 @@
+[
+    {
+        "repo": "fullstack-data-pipeline",
+        "title": "Data Pipeline",
+        "emoji": "📈"
+    },
+    {
+        "repo": "my-portfolio",
+        "title": "Portfólio Pessoal",
+        "emoji": "🌐"
+    },
+    {
+        "repo": "SpaceX-Page",
+        "title": "Template página da Space X",
+        "emoji": "🛰️"
+    },
+    {
+        "repo": "totem-autoatendimento-ru",
+        "title": "Totem de Autoatendimento",
+        "emoji": "☕"
+    }
+]
