@@ -43,35 +43,37 @@
 <br>
 
 <h3 align="center">Projetos em Destaque</h3>
-
-<table width="100%" cellspacing="1" cellpadding="16" bgcolor="#30363d">
-  <tr>
+<!-- START_FEATURED_PROJECTS -->
+<table width="100%" cellspacing="0" cellpadding="12">
+<tr>
     <td width="50%" valign="top" bgcolor="#0d1117">
-      <h4 align="center">📊 <a href="">Driva Data Pipeline</a></h4>
-      <p align="center"><code>FastAPI</code> • <code>Angular</code> • <code>n8n</code> • <code>PostgreSQL</code></p>
-      <p align="center">Pipeline B2B automatizado com arquitetura Medallion (Bronze/Gold), orquestração de ingestão periódica e dashboard em tempo real.</p>
+      <h4 align="center">📈 <a href="https://github.com/GuiMarcos/fullstack-data-pipeline">Data Pipeline</a></h4>
+      <p align="center"><b>Angular • Docker • N8n • Postgresql</b></p>
+      <p>Pipeline ponta a ponta para ingestão, transformação e visualização de dados B2B. Arquitetura em camadas (Bronze/Gold) orquestrada com n8n, API em FastAPI, PostgreSQL e Dashboard interativo em Angular 19. Totalmente containerizado com Docker.</p>
     </td>
+    <td width="1" bgcolor="#30363d" style="padding:0;"></td>
     <td width="50%" valign="top" bgcolor="#0d1117">
-      <h4 align="center">🌐 <a href="">Portfólio Pessoal</a></h4>
-      <p align="center"><code>Angular</code> • <code>SCSS</code> • <code>UI/UX</code></p>
-      <p align="center">Desenvolvimento de interface responsiva e moderna, focada em performance, arquitetura de componentes e design acessível.</p>
+      <h4 align="center">🌐 <a href="https://github.com/GuiMarcos/my-portfolio">Portfólio Pessoal</a></h4>
+      <p align="center"><b>Angular • Html5 • SCSS • TypeScript</b></p>
+      <p>Meu espaço na web. Portfólio construído com Angular, unindo engenharia de software e atenção a UI/UX.</p>
     </td>
-  </tr>
-  <tr>
+</tr>
+<tr>
     <td width="50%" valign="top" bgcolor="#0d1117">
-      <h4 align="center">☕ <a href="">Totem de Autoatendimento</a></h4>
-      <p align="center"><code>Java</code> • <code>JDBC</code> • <code>PostgreSQL</code></p>
-      <p align="center">MVP de sistema desktop com arquitetura em camadas para restaurante universitário, incluindo validações de dados e operações CRUD.</p>
+      <h4 align="center">🛰️ <a href="https://github.com/GuiMarcos/SpaceX-Page">Página inspirada na Space X</a></h4>
+      <p align="center"><b>HTML • SCSS</b></p>
+      <p>Landing page responsiva inspirada na SpaceX. Projeto focado em estruturação semântica e estilização avançada com HTML e SCSS.</p>
     </td>
+    <td width="1" bgcolor="#30363d" style="padding:0;"></td>
     <td width="50%" valign="top" bgcolor="#0d1117">
-      <h4 align="center">🛰️ <a href="">Página da Space X</a></h4>
-      <p align="center"><code>HTML</code> • <code>SCSS</code></p>
-      <p align="center">Página desenvolvida apenas com HTML E SCSS com temática da Space X.</p>
+      <h4 align="center">☕ <a href="https://github.com/GuiMarcos/totem-autoatendimento-ru">Totem de Autoatendimento</a></h4>
+      <p align="center"><b>Java • Maven • SQL • Uml</b></p>
+      <p>Um MVP de um totem de autoatendimento para o restaurante universitário.</p>
     </td>
-  </tr>
+</tr>
 </table>
+<!-- END_FEATURED_PROJECTS -->
 <br>
-
 <h3 align="center">Tecnologias</h3>
 
 <div align="center">
