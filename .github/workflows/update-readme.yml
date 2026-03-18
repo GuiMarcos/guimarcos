@@ -1,6 +1,9 @@
 name: Atualizar README com Projetos
 
 on:
+  push:
+    branches:
+      - main
   schedule:
     # Roda todo dia às 08:00 UTC (ajuste o horário conforme necessário)
     - cron: '0 8 * * *'
