@@ -18,9 +18,9 @@
 
 <br>
 
-<table width="100%" cellspacing="0" cellpadding="0">
+<table width="100%" cellspacing="0" cellpadding="0" style="border-collapse:collapse;border:none;">
   <tr>
-    <td width="60%" valign="top">
+    <td width="60%" valign="top" style="border:none;">
     <p><b>Desenvolvedor Full-Stack</b></p>
       <blockquote>
         Desenvolvo soluções de ponta a ponta, combinando back-end robusto com interfaces front-end acessíveis, responsivas e orientadas a performance.
@@ -34,7 +34,7 @@
         <li>Atuação em levantamento de requisitos com usuários e aplicação de boas práticas de UI/UX.</li>
       </ul>
     </td>
-    <td valign="top" align="right">
+    <td valign="top" align="right" style="border:none;">
       <img src="assets/vertical.jpg" width="100%" alt="Imagem Lateral">
     </td>
   </tr>
@@ -44,28 +44,28 @@
 
 <h3 align="center">Projetos em Destaque</h3>
 <!-- START_FEATURED_PROJECTS -->
-<table width="100%" cellspacing="0" cellpadding="12">
+<table width="100%" cellspacing="0" cellpadding="12" style="border-collapse:collapse;">
 <tr>
-    <td width="50%" valign="top" bgcolor="#0d1117">
+  <td width="50%" valign="top" style="background-color:#30363d;border:1px solid #000000;">
       <h4 align="center">📈 <a href="https://github.com/GuiMarcos/fullstack-data-pipeline">Data Pipeline</a></h4>
       <p align="center"><b>Angular • Docker • N8n • Postgresql</b></p>
       <p>Pipeline ponta a ponta para ingestão, transformação e visualização de dados B2B. Arquitetura em camadas (Bronze/Gold) orquestrada com n8n, API em FastAPI, PostgreSQL e Dashboard interativo em Angular 19. Totalmente containerizado com Docker.</p>
     </td>
-    <td width="1" bgcolor="#30363d" style="padding:0;"></td>
-    <td width="50%" valign="top" bgcolor="#0d1117">
+    <td width="1" style="background-color:#000000;padding:0;"></td>
+    <td width="50%" valign="top" style="background-color:#30363d;border:1px solid #000000;">
       <h4 align="center">🌐 <a href="https://github.com/GuiMarcos/my-portfolio">Portfólio Pessoal</a></h4>
       <p align="center"><b>Angular • Html5 • SCSS • TypeScript</b></p>
       <p>Meu espaço na web. Portfólio construído com Angular, unindo engenharia de software e atenção a UI/UX.</p>
     </td>
 </tr>
 <tr>
-    <td width="50%" valign="top" bgcolor="#0d1117">
+    <td width="50%" valign="top" style="background-color:#30363d;border:1px solid #000000;">
       <h4 align="center">🛰️ <a href="https://github.com/GuiMarcos/SpaceX-Page">Página inspirada na Space X</a></h4>
       <p align="center"><b>HTML • SCSS</b></p>
       <p>Landing page responsiva inspirada na SpaceX. Projeto focado em estruturação semântica e estilização avançada com HTML e SCSS.</p>
     </td>
-    <td width="1" bgcolor="#30363d" style="padding:0;"></td>
-    <td width="50%" valign="top" bgcolor="#0d1117">
+    <td width="1" style="background-color:#000000;padding:0;"></td>
+    <td width="50%" valign="top" style="background-color:#30363d;border:1px solid #000000;">
       <h4 align="center">☕ <a href="https://github.com/GuiMarcos/totem-autoatendimento-ru">Totem de Autoatendimento</a></h4>
       <p align="center"><b>Java • Maven • SQL • Uml</b></p>
       <p>Um MVP de um totem de autoatendimento para o restaurante universitário.</p>
@@ -92,7 +92,7 @@
 </div>
 <br/>
 <details align="center">
-  <summary><b>Ver mais</b></summary>
+  <summary align="center"><b>Ver mais</b></summary>
 
   <h4 align="center">Frontend</h4>
   <div align="center">
@@ -145,12 +145,12 @@
 <h3 align="center">Estatísticas</h3>
 
 <div align="center">
-  <table cellspacing="0" cellpadding="0" border="0">
+  <table cellspacing="0" cellpadding="0" border="0" style="border-collapse:collapse;border:none;">
     <tr>
-      <td>
+      <td style="border:none;">
         <img src="https://github-readme-stats.vercel.app/api?username=guimarcos&show_icons=true&bg_color=0d1117&text_color=ffffff&icon_color=ffffff&title_color=ffffff&border_color=30363d&hide_border=false&line_height=24" width="410" height="185" />
       </td>
-      <td width="10"></td> <td>
+      <td width="10" style="border:none;"></td> <td style="border:none;">
         <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=guimarcos&layout=compact&bg_color=0d1117&text_color=ffffff&title_color=ffffff&border_color=30363d&hide_border=false&langs_count=6" width="410" height="185" />
       </td>
     </tr>

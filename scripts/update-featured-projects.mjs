@@ -82,7 +82,7 @@ function buildCard(project, repoData) {
     const description = repoData.description || 'Sem descrição.';
 
     return [
-        '    <td width="50%" valign="top" bgcolor="#0d1117">',
+        '    <td width="50%" valign="top" style="background-color:#30363d;border:1px solid #000000;">',
         `      <h4 align="center">${emoji} <a href="${escapeHtml(repoUrl)}">${escapeHtml(title)}</a></h4>`,
         `      <p align="center"><b>${escapeHtml(stack)}</b></p>`,
         `      <p>${escapeHtml(description)}</p>`,
@@ -95,17 +95,17 @@ function buildTable(cards) {
 
     for (let i = 0; i < cards.length; i += 2) {
         const left = cards[i];
-        const right = cards[i + 1] || '    <td width="50%" valign="top" bgcolor="#0d1117"></td>';
+        const right = cards[i + 1] || '    <td width="50%" valign="top" style="background-color:#30363d;border:1px solid #000000;"></td>';
 
         rows.push('<tr>');
         rows.push(left);
-        rows.push('    <td width="1" bgcolor="#30363d" style="padding:0;"></td>');
+        rows.push('    <td width="1" style="background-color:#000000;padding:0;"></td>');
         rows.push(right);
         rows.push('</tr>');
     }
 
     return [
-        '<table width="100%" cellspacing="0" cellpadding="12">',
+        '<table width="100%" cellspacing="0" cellpadding="12" style="border-collapse:collapse;">',
         ...rows,
         '</table>',
     ].join('\n');
