@@ -40,33 +40,31 @@
 
 <h3 align="center">Projetos em Destaque</h3>
 <!-- START_FEATURED_PROJECTS -->
-<table width="100%" cellspacing="0" cellpadding="12" border="1" bordercolor="#000000" bgcolor="#30363d">
-<tr bgcolor="#30363d">
-    <td width="50%" valign="top" bgcolor="#30363d">
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
       <h4 align="center">📈 <a href="https://github.com/GuiMarcos/fullstack-data-pipeline">Data Pipeline</a></h4>
       <p align="center"><b>Angular • Docker • n8n • PostgreSQL</b></p>
       <p>Pipeline ponta a ponta para ingestão, transformação e visualização de dados B2B. Arquitetura em camadas (Bronze/Gold) orquestrada com n8n, API em FastAPI, PostgreSQL e Dashboard interativo em Angular 19. Totalmente containerizado com Docker.</p>
     </td>
-    <td width="1" bgcolor="#000000"></td>
-    <td width="50%" valign="top" bgcolor="#30363d">
+    <td width="50%" valign="top">
       <h4 align="center">🌐 <a href="https://github.com/GuiMarcos/my-portfolio">Portfólio Pessoal</a></h4>
       <p align="center"><b>Angular • HTML5 • SCSS • TypeScript</b></p>
       <p>Meu espaço na web. Portfólio construído com Angular, unindo engenharia de software e atenção a UI/UX.</p>
     </td>
-</tr>
-<tr bgcolor="#30363d">
-    <td width="50%" valign="top" bgcolor="#30363d">
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
       <h4 align="center">🛰️ <a href="https://github.com/GuiMarcos/SpaceX-Page">Página inspirada na Space X</a></h4>
       <p align="center"><b>HTML • SCSS</b></p>
       <p>Landing page responsiva inspirada na SpaceX. Projeto focado em estruturação semântica e estilização avançada com HTML e SCSS.</p>
     </td>
-    <td width="1" bgcolor="#000000"></td>
-    <td width="50%" valign="top" bgcolor="#30363d">
+    <td width="50%" valign="top">
       <h4 align="center">☕ <a href="https://github.com/GuiMarcos/totem-autoatendimento-ru">Totem de Autoatendimento</a></h4>
       <p align="center"><b>Java • Maven • SQL • UML</b></p>
       <p>Um MVP de um totem de autoatendimento para o restaurante universitário.</p>
     </td>
-</tr>
+  </tr>
 </table>
 <!-- END_FEATURED_PROJECTS -->
 <br>

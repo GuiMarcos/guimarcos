@@ -87,7 +87,7 @@ function buildCard(project, repoData) {
     const description = repoData.description || 'Sem descrição.';
 
     return [
-        '    <td width="50%" valign="top" bgcolor="#30363d">',
+        '    <td width="50%" valign="top">',
         `      <h4 align="center">${emoji} <a href="${escapeHtml(repoUrl)}">${escapeHtml(title)}</a></h4>`,
         `      <p align="center"><b>${escapeHtml(stack)}</b></p>`,
         `      <p>${escapeHtml(description)}</p>`,
@@ -100,17 +100,16 @@ function buildTable(cards) {
 
     for (let i = 0; i < cards.length; i += 2) {
         const left = cards[i];
-        const right = cards[i + 1] || '    <td width="50%" valign="top" bgcolor="#30363d"></td>';
+        const right = cards[i + 1] || '    <td width="50%" valign="top"></td>';
 
-        rows.push('<tr bgcolor="#30363d">');
+        rows.push('  <tr>');
         rows.push(left);
-        rows.push('    <td width="1" bgcolor="#000000"></td>');
         rows.push(right);
-        rows.push('</tr>');
+        rows.push('  </tr>');
     }
 
     return [
-        '<table width="100%" cellspacing="0" cellpadding="12" border="1" bordercolor="#000000" bgcolor="#30363d">',
+        '<table width="100%">',
         ...rows,
         '</table>',
     ].join('\n');
