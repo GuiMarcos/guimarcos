@@ -46,7 +46,7 @@
 <!-- START_FEATURED_PROJECTS -->
 <table width="100%" cellspacing="0" cellpadding="12" style="border-collapse:collapse;">
 <tr>
-  <td width="50%" valign="top" style="background-color:#30363d;border:1px solid #000000;">
+    <td width="50%" valign="top" style="background-color:#30363d;border:1px solid #000000;">
       <h4 align="center">📈 <a href="https://github.com/GuiMarcos/fullstack-data-pipeline">Data Pipeline</a></h4>
       <p align="center"><b>Angular • Docker • N8n • Postgresql</b></p>
       <p>Pipeline ponta a ponta para ingestão, transformação e visualização de dados B2B. Arquitetura em camadas (Bronze/Gold) orquestrada com n8n, API em FastAPI, PostgreSQL e Dashboard interativo em Angular 19. Totalmente containerizado com Docker.</p>
